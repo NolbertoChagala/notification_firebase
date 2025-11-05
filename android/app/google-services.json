@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "401821190971",
+    "project_id": "notificationflutter-13f33",
+    "storage_bucket": "notificationflutter-13f33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:401821190971:android:b3f5f26b05cc75ee78451e",
+        "android_client_info": {
+          "package_name": "com.example.notification_fire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAht8m26p2iwhI27lRpqAZWGWGKnHCyxrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
